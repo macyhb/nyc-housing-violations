@@ -4,8 +4,8 @@
 This project analyzes NYC housing maintenance code violations from January 2021 to December 2025. It examines how violations are distributed across buildings and identifies properties with notably high violation counts, combining HPD data with building-specific data from the Primary Land Use Tax Lot Output (PLUTO). 
 
 #Data Used - Sourced from NYC Open Data 
-Primary Land Use Tax Lot Output (PLUTO) 
-Housing Maintenance Code Violations (2021-2025)
+Primary Land Use Tax Lot Output (PLUTO) https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks/about_data
+Housing Maintenance Code Violations (2021-2025) https://data.cityofnewyork.us/Housing-Development/Housing-Maintenance-Code-Violations/wvxf-dwi5/about_data
 Merged using Borough-Block-Lot (BBL)
 
 #Methodology 
